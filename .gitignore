@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated loader variants (default naming; add your own --out dirs here)
+WhisperGen-*/
+Demo*/
+
+# Windows build droppings if you build a variant inside the repo
+x64/
+Debug/
+Release/
+*.user
+*.exe
+*.obj
