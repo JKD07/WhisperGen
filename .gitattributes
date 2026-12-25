@@ -1,0 +1,2 @@
+# Vendored upstream C template - exclude from GitHub language stats.
+WhisperLoader/** linguist-vendored
